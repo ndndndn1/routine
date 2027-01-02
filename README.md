@@ -46,6 +46,13 @@
 | [`invertible-neural-networks_bayesian-optimization_surrogate-modeling/`](./invertible-neural-networks_bayesian-optimization_surrogate-modeling/) | INN × bayesian optimization × surrogate (routine: 260423) |
 | [`physics-informed_sequential-design-of-experiments_active-learning/`](./physics-informed_sequential-design-of-experiments_active-learning/) | physics-informed × SDoE × active learning (routine: 260423) |
 | [`physics-informed_bayesian-optimization_surrogate-modeling/`](./physics-informed_bayesian-optimization_surrogate-modeling/) | physics-informed × BO × surrogate (routine: 260423) |
+| [`process-variation_active-learning_global-sensitivity-analysis_sensitivity-aware-sampling_surrogate-modeling/`](./process-variation_active-learning_global-sensitivity-analysis_sensitivity-aware-sampling_surrogate-modeling/) | process variation × AL × GSA × sensitivity-aware × surrogate (routine: 270102) |
+| [`physics-informed_mixture-density-networks_multimodal-inverse-design_surrogate-modeling/`](./physics-informed_mixture-density-networks_multimodal-inverse-design_surrogate-modeling/) | physics-informed × MDN × multimodal inverse × surrogate (routine: 270102) |
+| [`invertible-neural-networks_multimodal-inverse-design_surrogate-modeling/`](./invertible-neural-networks_multimodal-inverse-design_surrogate-modeling/) | INN (CFM) × multimodal inverse × surrogate (routine: 270102) |
+| [`tandem-structure_multimodal-inverse-design_transformer-specific-attribution_surrogate-modeling/`](./tandem-structure_multimodal-inverse-design_transformer-specific-attribution_surrogate-modeling/) | Tandem × multimodal inverse × Transformer attribution × surrogate (routine: 270102) |
+| [`active-learning_tandem-structure_bayesian-optimization_surrogate-modeling/`](./active-learning_tandem-structure_bayesian-optimization_surrogate-modeling/) | AL × Tandem × BO × surrogate (routine: 270102) |
+| [`active-learning_bayesian-optimization_surrogate-modeling/`](./active-learning_bayesian-optimization_surrogate-modeling/) | AL × BO × surrogate (routine: 270102) |
+| [`physics-informed_invertible-neural-networks_multimodal-inverse-design_surrogate-modeling/`](./physics-informed_invertible-neural-networks_multimodal-inverse-design_surrogate-modeling/) | physics-informed × INN (Diag-CFM) × multimodal inverse × surrogate (routine: 270102) |
 
 
 ## 논문 인덱스 (중복 방지)
@@ -80,6 +87,14 @@
 | 2503.00420 | A Physics-Informed Bayesian Optimization Method for Rapid Development of Electrical Machines | 260420 |
 | 2509.04651 | Sensitivity-Driven Adaptive Surrogate Modeling for Simulation and Optimization of Dynamical Systems | 260420 |
 | 2602.04537 | An Efficient Bayesian Framework for Inverse Problems via Optimization and Inversion | 260420 |
+| 2608.11594 | Process–Fracture Mapping of a DLP-Printed Photopolymer Using Bayesian Active Learning and Surrogate-Based Sensitivity Analysis | 270102 |
+| 2612.12738 | Physics-Informed Learning for Degenerate Inverse Design of Surface Acoustic Wave Resonators | 270102 |
+| 2609.00863 | Conditional Flow Matching for ML-Based Inverse Design Problems | 270102 |
+| 2610.39300 | Multi-Solution Inverse Design of Pixelated Patch Antennas Using an Autoregressive Transformer | 270102 |
+| 2611.40053 | Learning While Searching: Inverse Design through Online Refinement and Offline Reuse (ORO) | 270102 |
+| 2608.00841 | SALE: Robust Surrogate-Based Bayesian Inference via Sampling-Based Adaptive Active Learning | 270102 |
+| 2611.17560 | Generative Design with Real-time Physics Explainability: Towards Product Definition in the Age of AI | 270102 |
+| 2610.39993 | A Physics-Informed Uncertainty-Aware Surrogate for p-n Junction Diodes | 270102 |
 
 ## How to use
 
@@ -122,8 +137,8 @@ S_new, X_new = suggest_next_batch(
 
 ## 트리거
 
-- 일자 명시 ±1개월 범위의 논문을 수집. 일자 없으면 루틴 실행 일자(현재 `2026-04-20`, 태그 `260420`)를 기준으로 -24개월 윈도우.
-- 키워드 ≥2 매칭, 이전 인덱스와 중복 제외.
+- 일자 명시 ±1개월 범위의 논문을 수집. 일자 없으면 루틴 실행 일자(현재 `2027-01-02`, 태그 `270102`)를 기준으로 -24개월 윈도우.
+- 키워드 ≥3 매칭, 이전 인덱스와 중복 제외.
 
 ## 구조
 
